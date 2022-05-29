@@ -1,4 +1,5 @@
-## Copy request/response headers
+## Issue reporting 
+### Copy request/response headers
 
 
   Right click individual requests to copy request/response headers. Also particularly useful, the `Copy as cURL` option will generate a curl query to reproduce the request. If the request type is _application/json_ you can also "replay" the request.
@@ -8,7 +9,7 @@
 
 ***
 
-## Formatting request/response headers
+### Formatting request/response headers
 
 Use triple backticks  ``` or triple backticks plus http to format request/response headers
 
