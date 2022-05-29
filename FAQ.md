@@ -9,7 +9,7 @@
 
 ***
 
-### Formatting request/response headers
+### Formatting request/response headers block
 
 Use triple backticks  ``` or triple backticks plus http to format request/response headers
 
