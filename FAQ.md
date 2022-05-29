@@ -8,4 +8,32 @@
 
 ***
 
+## Formatting request/response headers
+
+Use triple backticks  ``` or triple backticks plus http to format request/response headers
+
+````
+
+  ```http
+  POST http://example.com/upload
+  Content-Type: application/json; charset=UTF-8
+  X-Upload-Content-Length: 2469036
+  X-Upload-Content-Type: video/mp4
+
+  {"name":"file.mp4","mimeType":"video/mp4","size":2469036,"lastModified":1497077951924}
+  ```
+````
+Result:
+
+  ```http
+  POST http://example.com/upload
+  Content-Type: application/json; charset=UTF-8
+  X-Upload-Content-Length: 2469036
+  X-Upload-Content-Type: video/mp4
+
+  {"name":"file.mp4","mimeType":"video/mp4","size":2469036,"lastModified":1497077951924}
+  ```
+
+
+
 
