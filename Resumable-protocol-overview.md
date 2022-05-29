@@ -1,6 +1,6 @@
 
 
-### REQUESTS OVERVIEW
+### Requests overview
 
 - `create:`
 
@@ -83,7 +83,7 @@
   Content-Length: 0
   ```
 
-### EXTRAS (EXPERIMENTAL)
+### Extras (experimental)
 
 - `update:`
 
