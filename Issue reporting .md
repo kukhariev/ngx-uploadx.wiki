@@ -1,4 +1,3 @@
-## Issue reporting 
 ### Copy request/response headers
 
 
